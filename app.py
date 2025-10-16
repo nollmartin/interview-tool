@@ -28,7 +28,7 @@ def show_feedback():
 
 # Setup stage for collecting user details
 if not st.session_state.setup_complete:
-    st.subheader('Personal Information')
+    st.subheader('Personal Information (UV-ről egy szót sem!!!)')
 
     # Initialize session state for personal information
     if "name" not in st.session_state:
